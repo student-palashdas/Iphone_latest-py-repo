@@ -1,0 +1,861 @@
+iPhone Model,Segment,Price Tier,Launch Date,Date,Month,Year,Months Since Launch,Monthly Sales,Cumulative Sales,Market Share,Adoption Rate,Product Status,Product Lifetime,Lifecycle Stage,Is Flagship,Discontinued Event,End Date
+iPhone 6,Flagship,Premium,2014-09-19,2014-09-01,9,2014,0,14.242,14.242,0.6035,0.111,Discontinued,59,Introduction,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2014-09-01,9,2014,0,9.356,9.356,0.3965,0.1239,Discontinued,56,Introduction,True,1,2019-04-19
+iPhone 6,Flagship,Premium,2014-09-19,2014-10-01,10,2014,1,1.73,15.972,0.645,0.1245,Discontinued,59,Introduction,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2014-10-01,10,2014,1,0.952,10.308,0.355,0.1365,Discontinued,56,Introduction,True,1,2019-04-19
+iPhone 6,Flagship,Premium,2014-09-19,2014-11-01,11,2014,2,2.074,18.046,0.6528,0.1406,Discontinued,59,Introduction,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2014-11-01,11,2014,2,1.103,11.411,0.3472,0.1511,Discontinued,56,Introduction,True,1,2019-04-19
+iPhone 6,Flagship,Premium,2014-09-19,2014-12-01,12,2014,3,2.141,20.186,0.6498,0.1573,Discontinued,59,Introduction,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2014-12-01,12,2014,3,1.154,12.566,0.3502,0.1664,Discontinued,56,Introduction,True,1,2019-04-19
+iPhone 6,Flagship,Premium,2014-09-19,2015-01-01,1,2015,4,1.723,21.909,0.5954,0.1707,Discontinued,59,Introduction,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2015-01-01,1,2015,4,1.171,13.736,0.4046,0.1819,Discontinued,56,Introduction,True,1,2019-04-19
+iPhone 6,Flagship,Premium,2014-09-19,2015-02-01,2,2015,5,1.789,23.698,0.6077,0.1847,Discontinued,59,Introduction,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2015-02-01,2,2015,5,1.155,14.892,0.3923,0.1972,Discontinued,56,Introduction,True,1,2019-04-19
+iPhone 6,Flagship,Premium,2014-09-19,2015-03-01,3,2015,6,1.995,25.693,0.6325,0.2002,Discontinued,59,Introduction,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2015-03-01,3,2015,6,1.159,16.051,0.3675,0.2125,Discontinued,56,Introduction,True,1,2019-04-19
+iPhone 6,Flagship,Premium,2014-09-19,2015-04-01,4,2015,7,2.032,27.725,0.6451,0.216,Discontinued,59,Introduction,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2015-04-01,4,2015,7,1.118,17.169,0.3549,0.2273,Discontinued,56,Introduction,True,1,2019-04-19
+iPhone 6,Flagship,Premium,2014-09-19,2015-05-01,5,2015,8,2.305,30.031,0.653,0.234,Discontinued,59,Introduction,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2015-05-01,5,2015,8,1.225,18.394,0.347,0.2435,Discontinued,56,Introduction,True,1,2019-04-19
+iPhone 6,Flagship,Premium,2014-09-19,2015-06-01,6,2015,9,2.515,32.546,0.619,0.2536,Discontinued,59,Introduction,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2015-06-01,6,2015,9,1.548,19.941,0.381,0.264,Discontinued,56,Introduction,True,1,2019-04-19
+iPhone 6,Flagship,Premium,2014-09-19,2015-07-01,7,2015,10,3.341,35.887,0.6643,0.2796,Discontinued,59,Introduction,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2015-07-01,7,2015,10,1.688,21.63,0.3357,0.2864,Discontinued,56,Introduction,True,1,2019-04-19
+iPhone 6,Flagship,Premium,2014-09-19,2015-08-01,8,2015,11,3.851,39.738,0.681,0.3096,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2015-08-01,8,2015,11,1.804,23.433,0.319,0.3102,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6,Flagship,Premium,2014-09-19,2015-09-01,9,2015,12,4.118,43.856,0.2077,0.3417,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2015-09-01,9,2015,12,2.044,25.477,0.1031,0.3373,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2015-09-01,9,2015,0,13.666,13.666,0.6892,0.1393,Discontinued,55,Introduction,True,1,2020-03-25
+iPhone 6,Flagship,Premium,2014-09-19,2015-10-01,10,2015,13,4.746,48.602,0.5451,0.3787,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2015-10-01,10,2015,13,2.228,27.705,0.2559,0.3668,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2015-10-01,10,2015,1,1.732,15.398,0.1989,0.157,Discontinued,55,Introduction,True,1,2020-03-25
+iPhone 6,Flagship,Premium,2014-09-19,2015-11-01,11,2015,14,4.643,53.244,0.5194,0.4149,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2015-11-01,11,2015,14,2.522,30.227,0.2821,0.4002,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2015-11-01,11,2015,2,1.775,17.172,0.1985,0.1751,Discontinued,55,Introduction,True,1,2020-03-25
+iPhone 6,Flagship,Premium,2014-09-19,2015-12-01,12,2015,15,4.124,57.368,0.4846,0.447,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2015-12-01,12,2015,15,2.408,32.635,0.283,0.4321,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2015-12-01,12,2015,3,1.978,19.151,0.2324,0.1952,Discontinued,55,Introduction,True,1,2020-03-25
+iPhone 6,Flagship,Premium,2014-09-19,2016-01-01,1,2016,16,4.237,61.605,0.5098,0.48,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2016-01-01,1,2016,16,2.363,34.998,0.2843,0.4633,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2016-01-01,1,2016,4,1.711,20.861,0.2059,0.2127,Discontinued,55,Introduction,True,1,2020-03-25
+iPhone 6,Flagship,Premium,2014-09-19,2016-02-01,2,2016,17,3.566,65.171,0.4974,0.5078,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2016-02-01,2,2016,17,2.035,37.033,0.2839,0.4903,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2016-02-01,2,2016,5,1.568,22.429,0.2187,0.2286,Discontinued,55,Introduction,True,1,2020-03-25
+iPhone 6,Flagship,Premium,2014-09-19,2016-03-01,3,2016,18,3.793,68.964,0.2882,0.5374,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2016-03-01,3,2016,18,1.997,39.029,0.1517,0.5167,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2016-03-01,3,2016,6,1.691,24.12,0.1285,0.2459,Discontinued,55,Introduction,True,1,2020-03-25
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2016-03-01,3,2016,0,5.679,5.679,0.4315,0.1715,Discontinued,53,Introduction,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2016-04-01,4,2016,19,3.453,72.418,0.4445,0.5643,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2016-04-01,4,2016,19,2.016,41.045,0.2595,0.5434,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2016-04-01,4,2016,7,1.753,25.873,0.2257,0.2637,Discontinued,55,Introduction,True,1,2020-03-25
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2016-04-01,4,2016,1,0.546,6.226,0.0703,0.188,Discontinued,53,Introduction,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2016-05-01,5,2016,20,3.482,75.899,0.4348,0.5914,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2016-05-01,5,2016,20,1.942,42.987,0.2425,0.5691,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2016-05-01,5,2016,8,2.066,27.939,0.258,0.2848,Discontinued,55,Introduction,True,1,2020-03-25
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2016-05-01,5,2016,2,0.519,6.745,0.0648,0.2037,Discontinued,53,Introduction,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2016-06-01,6,2016,21,3.548,79.447,0.4179,0.6191,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2016-06-01,6,2016,21,2.187,45.174,0.2576,0.5981,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2016-06-01,6,2016,9,2.277,30.217,0.2682,0.308,Discontinued,55,Introduction,True,1,2020-03-25
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2016-06-01,6,2016,3,0.479,7.224,0.0564,0.2181,Discontinued,53,Introduction,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2016-07-01,7,2016,22,4.313,83.761,0.4538,0.6527,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2016-07-01,7,2016,22,2.182,47.357,0.2296,0.627,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2016-07-01,7,2016,10,2.553,32.77,0.2686,0.3341,Discontinued,55,Growth,True,1,2020-03-25
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2016-07-01,7,2016,4,0.456,7.68,0.048,0.2319,Discontinued,53,Introduction,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2016-08-01,8,2016,23,4.121,87.881,0.4077,0.6848,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2016-08-01,8,2016,23,2.369,49.726,0.2344,0.6583,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2016-08-01,8,2016,11,3.137,35.907,0.3104,0.366,Discontinued,55,Growth,True,1,2020-03-25
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2016-08-01,8,2016,5,0.48,8.161,0.0475,0.2464,Discontinued,53,Introduction,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2016-09-01,9,2016,24,4.085,91.967,0.1687,0.7166,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2016-09-01,9,2016,24,2.426,52.152,0.1002,0.6904,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2016-09-01,9,2016,12,2.884,38.791,0.1191,0.3954,Discontinued,55,Growth,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2016-09-01,9,2016,0,14.314,14.314,0.591,0.142,Discontinued,57,Introduction,True,1,2021-05-16
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2016-09-01,9,2016,6,0.51,8.671,0.0211,0.2618,Discontinued,53,Introduction,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2016-10-01,10,2016,25,3.965,95.932,0.343,0.7475,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2016-10-01,10,2016,25,2.237,54.389,0.1935,0.7201,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2016-10-01,10,2016,13,3.177,41.968,0.2748,0.4278,Discontinued,55,Growth,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2016-10-01,10,2016,1,1.711,16.025,0.148,0.159,Discontinued,57,Introduction,True,1,2021-05-16
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2016-10-01,10,2016,7,0.471,9.142,0.0407,0.276,Discontinued,53,Introduction,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2016-11-01,11,2016,26,3.875,99.807,0.3328,0.7777,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2016-11-01,11,2016,26,2.356,56.744,0.2024,0.7512,Discontinued,56,Growth,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2016-11-01,11,2016,14,3.135,45.103,0.2693,0.4598,Discontinued,55,Growth,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2016-11-01,11,2016,2,1.781,17.806,0.153,0.1766,Discontinued,57,Introduction,True,1,2021-05-16
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2016-11-01,11,2016,8,0.496,9.639,0.0426,0.291,Discontinued,53,Introduction,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2016-12-01,12,2016,27,3.364,103.171,0.3031,0.8039,Discontinued,59,Growth,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2016-12-01,12,2016,27,1.965,58.71,0.1771,0.7773,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2016-12-01,12,2016,15,3.141,48.243,0.283,0.4918,Discontinued,55,Growth,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2016-12-01,12,2016,3,2.053,19.858,0.185,0.197,Discontinued,57,Introduction,True,1,2021-05-16
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2016-12-01,12,2016,9,0.574,10.213,0.0517,0.3084,Discontinued,53,Introduction,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2017-01-01,1,2017,28,2.863,106.034,0.2878,0.8262,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2017-01-01,1,2017,28,1.753,60.463,0.1762,0.8005,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2017-01-01,1,2017,16,2.714,50.957,0.2728,0.5195,Discontinued,55,Growth,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2017-01-01,1,2017,4,1.916,21.774,0.1926,0.216,Discontinued,57,Introduction,True,1,2021-05-16
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2017-01-01,1,2017,10,0.702,10.915,0.0706,0.3296,Discontinued,53,Growth,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2017-02-01,2,2017,29,2.396,108.43,0.2639,0.8449,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2017-02-01,2,2017,29,1.538,62.001,0.1694,0.8208,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2017-02-01,2,2017,17,2.871,53.828,0.3162,0.5487,Discontinued,55,Growth,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2017-02-01,2,2017,5,1.535,23.309,0.1691,0.2312,Discontinued,57,Introduction,True,1,2021-05-16
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2017-02-01,2,2017,11,0.74,11.655,0.0815,0.3519,Discontinued,53,Growth,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2017-03-01,3,2017,30,2.266,110.696,0.2685,0.8626,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2017-03-01,3,2017,30,1.321,63.322,0.1565,0.8383,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2017-03-01,3,2017,18,2.505,56.333,0.2968,0.5743,Discontinued,55,Growth,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2017-03-01,3,2017,6,1.571,24.88,0.1861,0.2468,Discontinued,57,Introduction,True,1,2021-05-16
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2017-03-01,3,2017,12,0.777,12.432,0.0921,0.3754,Discontinued,53,Growth,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2017-04-01,4,2017,31,1.69,112.386,0.2261,0.8757,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2017-04-01,4,2017,31,1.203,64.525,0.1609,0.8542,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2017-04-01,4,2017,19,2.195,58.528,0.2936,0.5966,Discontinued,55,Growth,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2017-04-01,4,2017,7,1.479,26.359,0.1978,0.2615,Discontinued,57,Introduction,True,1,2021-05-16
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2017-04-01,4,2017,13,0.909,13.342,0.1216,0.4028,Discontinued,53,Growth,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2017-05-01,5,2017,32,1.56,113.946,0.2071,0.8879,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2017-05-01,5,2017,32,1.079,65.605,0.1433,0.8685,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2017-05-01,5,2017,20,2.298,60.825,0.3051,0.6201,Discontinued,55,Growth,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2017-05-01,5,2017,8,1.718,28.078,0.2281,0.2785,Discontinued,57,Introduction,True,1,2021-05-16
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2017-05-01,5,2017,14,0.877,14.218,0.1164,0.4293,Discontinued,53,Growth,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2017-06-01,6,2017,33,1.481,115.427,0.1813,0.8994,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2017-06-01,6,2017,33,1.039,66.644,0.1272,0.8823,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2017-06-01,6,2017,21,2.655,63.48,0.325,0.6471,Discontinued,55,Growth,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2017-06-01,6,2017,9,2.081,30.158,0.2548,0.2992,Discontinued,57,Introduction,True,1,2021-05-16
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2017-06-01,6,2017,15,0.912,15.13,0.1117,0.4568,Discontinued,53,Growth,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2017-07-01,7,2017,34,1.613,117.04,0.1806,0.912,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2017-07-01,7,2017,34,1.066,67.71,0.1194,0.8964,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2017-07-01,7,2017,22,2.921,66.401,0.3271,0.6769,Discontinued,55,Growth,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2017-07-01,7,2017,10,2.548,32.707,0.2854,0.3245,Discontinued,57,Introduction,True,1,2021-05-16
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2017-07-01,7,2017,16,0.781,15.912,0.0875,0.4804,Discontinued,53,Growth,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2017-08-01,8,2017,35,1.624,118.664,0.1796,0.9246,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2017-08-01,8,2017,35,0.934,68.644,0.1033,0.9088,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2017-08-01,8,2017,23,3.288,69.689,0.3636,0.7104,Discontinued,55,Growth,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2017-08-01,8,2017,11,2.543,35.25,0.2812,0.3497,Discontinued,57,Growth,True,1,2021-05-16
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2017-08-01,8,2017,17,0.653,16.565,0.0722,0.5001,Discontinued,53,Growth,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2017-09-01,9,2017,36,1.41,120.074,0.0585,0.9356,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2017-09-01,9,2017,36,0.913,69.557,0.0379,0.9209,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2017-09-01,9,2017,24,3.508,73.197,0.1455,0.7462,Discontinued,55,Growth,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2017-09-01,9,2017,12,2.825,38.075,0.1172,0.3777,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2017-09-01,9,2017,0,14.848,14.848,0.6158,0.19,Discontinued,51,Introduction,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2017-09-01,9,2017,18,0.607,17.171,0.0252,0.5185,Discontinued,53,Growth,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2017-10-01,10,2017,37,1.212,121.286,0.1251,0.9451,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2017-10-01,10,2017,37,0.848,70.405,0.0875,0.9321,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2017-10-01,10,2017,25,2.894,76.092,0.2986,0.7757,Discontinued,55,Growth,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2017-10-01,10,2017,13,2.662,40.737,0.2747,0.4041,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2017-10-01,10,2017,1,1.342,16.191,0.1385,0.2072,Discontinued,51,Introduction,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2017-10-01,10,2017,19,0.733,17.905,0.0756,0.5406,Discontinued,53,Growth,False,1,2020-07-31
+iPhone 6,Flagship,Premium,2014-09-19,2017-11-01,11,2017,38,1.052,122.338,0.0467,0.9533,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2017-11-01,11,2017,38,0.765,71.169,0.034,0.9422,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2017-11-01,11,2017,26,2.409,78.501,0.1069,0.8002,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2017-11-01,11,2017,14,3.127,43.863,0.1388,0.4351,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2017-11-01,11,2017,2,1.668,17.859,0.074,0.2285,Discontinued,51,Introduction,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2017-11-01,11,2017,20,0.761,18.666,0.0338,0.5636,Discontinued,53,Growth,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2017-11-01,11,2017,0,12.745,12.745,0.5658,0.1435,Discontinued,49,Introduction,True,1,2021-11-03
+iPhone 6,Flagship,Premium,2014-09-19,2017-12-01,12,2017,39,0.973,123.311,0.0935,0.9609,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2017-12-01,12,2017,39,0.714,71.883,0.0686,0.9517,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2017-12-01,12,2017,27,1.939,80.44,0.1864,0.82,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2017-12-01,12,2017,15,2.829,46.692,0.2719,0.4632,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2017-12-01,12,2017,3,1.598,19.456,0.1536,0.249,Discontinued,51,Introduction,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2017-12-01,12,2017,21,0.722,19.388,0.0694,0.5854,Discontinued,53,Growth,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2017-12-01,12,2017,1,1.628,14.373,0.1565,0.1618,Discontinued,49,Introduction,True,1,2021-11-03
+iPhone 6,Flagship,Premium,2014-09-19,2018-01-01,1,2018,40,0.792,124.103,0.0802,0.967,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2018-01-01,1,2018,40,0.53,72.413,0.0536,0.9587,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2018-01-01,1,2018,28,1.977,82.417,0.2001,0.8402,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2018-01-01,1,2018,16,2.75,49.442,0.2783,0.4905,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2018-01-01,1,2018,4,1.375,20.832,0.1392,0.2666,Discontinued,51,Introduction,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2018-01-01,1,2018,22,0.777,20.165,0.0786,0.6088,Discontinued,53,Growth,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2018-01-01,1,2018,2,1.68,16.053,0.17,0.1807,Discontinued,49,Introduction,True,1,2021-11-03
+iPhone 6,Flagship,Premium,2014-09-19,2018-02-01,2,2018,41,0.626,124.729,0.0677,0.9719,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2018-02-01,2,2018,41,0.439,72.852,0.0475,0.9645,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2018-02-01,2,2018,29,1.537,83.954,0.1663,0.8558,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2018-02-01,2,2018,17,2.468,51.91,0.267,0.515,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2018-02-01,2,2018,5,1.378,22.21,0.1491,0.2842,Discontinued,51,Introduction,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2018-02-01,2,2018,23,0.949,21.115,0.1027,0.6375,Discontinued,53,Growth,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2018-02-01,2,2018,3,1.847,17.9,0.1998,0.2015,Discontinued,49,Introduction,True,1,2021-11-03
+iPhone 6,Flagship,Premium,2014-09-19,2018-03-01,3,2018,42,0.466,125.195,0.0544,0.9755,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2018-03-01,3,2018,42,0.399,73.251,0.0466,0.9698,Discontinued,56,Maturity,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2018-03-01,3,2018,30,1.349,85.303,0.1575,0.8696,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2018-03-01,3,2018,18,2.435,54.345,0.2843,0.5391,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2018-03-01,3,2018,6,1.413,23.624,0.165,0.3023,Discontinued,51,Introduction,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2018-03-01,3,2018,24,0.83,21.944,0.0969,0.6626,Discontinued,53,Growth,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2018-03-01,3,2018,4,1.672,19.572,0.1952,0.2204,Discontinued,49,Introduction,True,1,2021-11-03
+iPhone 6,Flagship,Premium,2014-09-19,2018-04-01,4,2018,43,0.416,125.612,0.0523,0.9788,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2018-04-01,4,2018,43,0.302,73.553,0.038,0.9738,Discontinued,56,Decline,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2018-04-01,4,2018,31,1.181,86.484,0.1484,0.8816,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2018-04-01,4,2018,19,2.085,56.43,0.2621,0.5598,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2018-04-01,4,2018,7,1.418,25.042,0.1782,0.3205,Discontinued,51,Introduction,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2018-04-01,4,2018,25,0.843,22.788,0.106,0.688,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2018-04-01,4,2018,5,1.711,21.283,0.2151,0.2396,Discontinued,49,Introduction,True,1,2021-11-03
+iPhone 6,Flagship,Premium,2014-09-19,2018-05-01,5,2018,44,0.366,125.977,0.0446,0.9816,Discontinued,59,Maturity,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2018-05-01,5,2018,44,0.292,73.845,0.0356,0.9776,Discontinued,56,Decline,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2018-05-01,5,2018,32,1.145,87.629,0.1396,0.8933,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2018-05-01,5,2018,20,2.177,58.607,0.2655,0.5814,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2018-05-01,5,2018,8,1.49,26.532,0.1817,0.3395,Discontinued,51,Introduction,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2018-05-01,5,2018,26,0.898,23.686,0.1095,0.7152,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2018-05-01,5,2018,6,1.833,23.116,0.2235,0.2603,Discontinued,49,Introduction,True,1,2021-11-03
+iPhone 6,Flagship,Premium,2014-09-19,2018-06-01,6,2018,45,0.341,126.318,0.0369,0.9843,Discontinued,59,Decline,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2018-06-01,6,2018,45,0.243,74.088,0.0263,0.9809,Discontinued,56,Decline,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2018-06-01,6,2018,33,1.215,88.844,0.1315,0.9057,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2018-06-01,6,2018,21,2.959,61.566,0.3202,0.6108,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2018-06-01,6,2018,9,1.697,28.228,0.1836,0.3612,Discontinued,51,Introduction,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2018-06-01,6,2018,27,0.765,24.451,0.0828,0.7383,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2018-06-01,6,2018,7,2.022,25.138,0.2188,0.283,Discontinued,49,Introduction,True,1,2021-11-03
+iPhone 6,Flagship,Premium,2014-09-19,2018-07-01,7,2018,46,0.336,126.655,0.0374,0.9869,Discontinued,59,Decline,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2018-07-01,7,2018,46,0.245,74.333,0.0272,0.9841,Discontinued,56,Decline,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2018-07-01,7,2018,34,1.135,89.979,0.1262,0.9172,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2018-07-01,7,2018,22,2.518,64.085,0.28,0.6357,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2018-07-01,7,2018,10,1.916,30.144,0.2131,0.3857,Discontinued,51,Growth,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2018-07-01,7,2018,28,0.698,25.149,0.0776,0.7593,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2018-07-01,7,2018,8,2.144,27.282,0.2384,0.3072,Discontinued,49,Introduction,True,1,2021-11-03
+iPhone 6,Flagship,Premium,2014-09-19,2018-08-01,8,2018,47,0.301,126.955,0.033,0.9892,Discontinued,59,Decline,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2018-08-01,8,2018,47,0.219,74.552,0.024,0.987,Discontinued,56,Decline,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2018-08-01,8,2018,35,1.09,91.069,0.1195,0.9284,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2018-08-01,8,2018,23,2.706,66.79,0.2968,0.6626,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2018-08-01,8,2018,11,2.221,32.364,0.2436,0.4142,Discontinued,51,Growth,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2018-08-01,8,2018,29,0.604,25.754,0.0662,0.7776,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2018-08-01,8,2018,9,1.977,29.259,0.2168,0.3294,Discontinued,49,Growth,True,1,2021-11-03
+iPhone 6,Flagship,Premium,2014-09-19,2018-09-01,9,2018,48,0.282,127.237,0.012,0.9914,Discontinued,59,Decline,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2018-09-01,9,2018,48,0.21,74.762,0.0089,0.9898,Discontinued,56,Decline,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2018-09-01,9,2018,36,0.974,92.043,0.0413,0.9383,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2018-09-01,9,2018,24,3.385,70.175,0.1437,0.6962,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2018-09-01,9,2018,12,2.643,35.007,0.1122,0.448,Discontinued,51,Growth,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2018-09-01,9,2018,30,0.556,26.31,0.0236,0.7944,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2018-09-01,9,2018,10,2.787,32.045,0.1183,0.3608,Discontinued,49,Growth,True,1,2021-11-03
+iPhone XS,Flagship,Premium,2018-09-21,2018-09-01,9,2018,0,12.725,12.725,0.5401,0.1823,Discontinued,46,Introduction,True,1,2022-06-21
+iPhone 6,Flagship,Premium,2014-09-19,2018-10-01,10,2018,49,0.236,127.473,0.0088,0.9933,Discontinued,59,Decline,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2018-10-01,10,2018,49,0.201,74.964,0.0075,0.9924,Discontinued,56,Decline,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2018-10-01,10,2018,37,0.848,92.892,0.0316,0.9469,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2018-10-01,10,2018,25,3.533,73.708,0.1318,0.7312,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2018-10-01,10,2018,13,2.053,37.06,0.0766,0.4742,Discontinued,51,Growth,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2018-10-01,10,2018,31,0.554,26.864,0.0207,0.8111,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2018-10-01,10,2018,11,3.128,35.174,0.1167,0.396,Discontinued,49,Growth,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2018-10-01,10,2018,0,14.765,14.765,0.5509,0.1362,Discontinued,61,Introduction,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2018-10-01,10,2018,1,1.482,14.208,0.0553,0.2036,Discontinued,46,Introduction,True,1,2022-06-21
+iPhone 6,Flagship,Premium,2014-09-19,2018-11-01,11,2018,50,0.2,127.673,0.0149,0.9948,Discontinued,59,Decline,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2018-11-01,11,2018,50,0.141,75.105,0.0105,0.9943,Discontinued,56,Decline,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2018-11-01,11,2018,38,0.813,93.705,0.0607,0.9552,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2018-11-01,11,2018,26,2.516,76.225,0.1877,0.7562,Discontinued,57,Growth,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2018-11-01,11,2018,14,2.451,39.512,0.1829,0.5056,Discontinued,51,Growth,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2018-11-01,11,2018,32,0.497,27.361,0.0371,0.8261,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2018-11-01,11,2018,12,3.524,38.697,0.2629,0.4357,Discontinued,49,Growth,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2018-11-01,11,2018,1,1.629,16.394,0.1215,0.1512,Discontinued,61,Introduction,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2018-11-01,11,2018,2,1.631,15.838,0.1217,0.2269,Discontinued,46,Introduction,True,1,2022-06-21
+iPhone 6,Flagship,Premium,2014-09-19,2018-12-01,12,2018,51,0.165,127.838,0.0126,0.9961,Discontinued,59,Decline,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2018-12-01,12,2018,51,0.135,75.24,0.0103,0.9961,Discontinued,56,Decline,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2018-12-01,12,2018,39,0.704,94.408,0.0536,0.9624,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2018-12-01,12,2018,27,2.386,78.611,0.1817,0.7799,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2018-12-01,12,2018,15,2.405,41.916,0.1831,0.5364,Discontinued,51,Growth,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2018-12-01,12,2018,33,0.527,27.888,0.0401,0.842,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2018-12-01,12,2018,13,4.0,42.697,0.3046,0.4807,Discontinued,49,Growth,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2018-12-01,12,2018,2,1.36,17.754,0.1036,0.1637,Discontinued,61,Introduction,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2018-12-01,12,2018,3,1.45,17.289,0.1104,0.2477,Discontinued,46,Introduction,True,1,2022-06-21
+iPhone 6,Flagship,Premium,2014-09-19,2019-01-01,1,2019,52,0.111,127.949,0.0097,0.997,Discontinued,59,Decline,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2019-01-01,1,2019,52,0.105,75.345,0.0092,0.9975,Discontinued,56,Decline,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2019-01-01,1,2019,40,0.637,95.045,0.0556,0.9689,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2019-01-01,1,2019,28,2.168,80.779,0.1894,0.8014,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2019-01-01,1,2019,16,2.234,44.15,0.1952,0.565,Discontinued,51,Growth,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2019-01-01,1,2019,34,0.448,28.336,0.0391,0.8556,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2019-01-01,1,2019,14,3.065,45.763,0.2678,0.5152,Discontinued,49,Growth,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2019-01-01,1,2019,3,1.387,19.141,0.1212,0.1765,Discontinued,61,Introduction,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2019-01-01,1,2019,4,1.292,18.58,0.1129,0.2662,Discontinued,46,Introduction,True,1,2022-06-21
+iPhone 6,Flagship,Premium,2014-09-19,2019-02-01,2,2019,53,0.094,128.043,0.0084,0.9977,Discontinued,59,Decline,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2019-02-01,2,2019,53,0.078,75.422,0.007,0.9985,Discontinued,56,Decline,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2019-02-01,2,2019,41,0.454,95.5,0.0406,0.9735,Discontinued,55,Maturity,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2019-02-01,2,2019,29,2.025,82.805,0.1812,0.8215,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2019-02-01,2,2019,17,1.934,46.084,0.173,0.5897,Discontinued,51,Growth,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2019-02-01,2,2019,35,0.535,28.871,0.0479,0.8717,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2019-02-01,2,2019,15,3.263,49.025,0.2919,0.5519,Discontinued,49,Growth,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2019-02-01,2,2019,4,1.306,20.447,0.1168,0.1886,Discontinued,61,Introduction,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2019-02-01,2,2019,5,1.488,20.069,0.1331,0.2876,Discontinued,46,Introduction,True,1,2022-06-21
+iPhone 6,Flagship,Premium,2014-09-19,2019-03-01,3,2019,54,0.073,128.116,0.0073,0.9983,Discontinued,59,Decline,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2019-03-01,3,2019,54,0.058,75.48,0.0058,0.9993,Discontinued,56,Decline,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2019-03-01,3,2019,42,0.389,95.888,0.039,0.9775,Discontinued,55,Decline,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2019-03-01,3,2019,30,1.455,84.26,0.1458,0.8359,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2019-03-01,3,2019,18,1.601,47.685,0.1604,0.6102,Discontinued,51,Growth,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2019-03-01,3,2019,36,0.503,29.374,0.0504,0.8869,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2019-03-01,3,2019,16,3.242,52.267,0.3248,0.5884,Discontinued,49,Growth,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2019-03-01,3,2019,5,1.337,21.784,0.1339,0.2009,Discontinued,61,Introduction,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2019-03-01,3,2019,6,1.324,21.392,0.1326,0.3065,Discontinued,46,Introduction,True,1,2022-06-21
+iPhone 6,Flagship,Premium,2014-09-19,2019-04-01,4,2019,55,0.06,128.176,0.0063,0.9988,Discontinued,59,Decline,True,1,2019-07-19
+iPhone 6 Plus,Flagship,Premium,2014-09-19,2019-04-01,4,2019,55,0.054,75.535,0.0057,1.0,Discontinued,56,Decline,True,1,2019-04-19
+iPhone 6s,Flagship,Premium,2015-09-25,2019-04-01,4,2019,43,0.297,96.185,0.0314,0.9805,Discontinued,55,Decline,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2019-04-01,4,2019,31,1.386,85.645,0.1465,0.8496,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2019-04-01,4,2019,19,1.785,49.47,0.1887,0.6331,Discontinued,51,Growth,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2019-04-01,4,2019,37,0.467,29.841,0.0494,0.901,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2019-04-01,4,2019,17,2.485,54.752,0.2627,0.6164,Discontinued,49,Growth,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2019-04-01,4,2019,6,1.432,23.216,0.1514,0.2141,Discontinued,61,Introduction,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2019-04-01,4,2019,7,1.493,22.885,0.1578,0.3279,Discontinued,46,Introduction,True,1,2022-06-21
+iPhone 6,Flagship,Premium,2014-09-19,2019-05-01,5,2019,56,0.054,128.23,0.0054,0.9992,Discontinued,59,Decline,True,1,2019-07-19
+iPhone 6s,Flagship,Premium,2015-09-25,2019-05-01,5,2019,44,0.252,96.437,0.0254,0.9831,Discontinued,55,Decline,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2019-05-01,5,2019,32,1.415,87.061,0.1425,0.8637,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2019-05-01,5,2019,20,1.968,51.439,0.1982,0.6582,Discontinued,51,Growth,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2019-05-01,5,2019,38,0.434,30.275,0.0437,0.9141,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2019-05-01,5,2019,18,2.791,57.543,0.281,0.6478,Discontinued,49,Growth,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2019-05-01,5,2019,7,1.482,24.697,0.1492,0.2278,Discontinued,61,Introduction,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2019-05-01,5,2019,8,1.535,24.421,0.1546,0.3499,Discontinued,46,Introduction,True,1,2022-06-21
+iPhone 6,Flagship,Premium,2014-09-19,2019-06-01,6,2019,57,0.055,128.285,0.0059,0.9996,Discontinued,59,Decline,True,1,2019-07-19
+iPhone 6s,Flagship,Premium,2015-09-25,2019-06-01,6,2019,45,0.24,96.677,0.0256,0.9855,Discontinued,55,Decline,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2019-06-01,6,2019,33,1.373,88.433,0.1463,0.8773,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2019-06-01,6,2019,21,1.641,53.079,0.1748,0.6792,Discontinued,51,Growth,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2019-06-01,6,2019,39,0.389,30.663,0.0414,0.9258,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2019-06-01,6,2019,19,2.434,59.977,0.2593,0.6752,Discontinued,49,Growth,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2019-06-01,6,2019,8,1.587,26.284,0.1691,0.2424,Discontinued,61,Introduction,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2019-06-01,6,2019,9,1.668,26.088,0.1777,0.3738,Discontinued,46,Growth,True,1,2022-06-21
+iPhone 6,Flagship,Premium,2014-09-19,2019-07-01,7,2019,58,0.05,128.335,0.005,1.0,Discontinued,59,Decline,True,1,2019-07-19
+iPhone 6s,Flagship,Premium,2015-09-25,2019-07-01,7,2019,46,0.232,96.909,0.0231,0.9879,Discontinued,55,Decline,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2019-07-01,7,2019,34,1.308,89.742,0.1301,0.8903,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2019-07-01,7,2019,22,2.067,55.146,0.2056,0.7057,Discontinued,51,Growth,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2019-07-01,7,2019,40,0.354,31.018,0.0352,0.9365,Discontinued,53,Maturity,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2019-07-01,7,2019,20,2.474,62.451,0.2461,0.7031,Discontinued,49,Growth,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2019-07-01,7,2019,9,1.599,27.883,0.1591,0.2571,Discontinued,61,Introduction,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2019-07-01,7,2019,10,1.969,28.057,0.1959,0.402,Discontinued,46,Growth,True,1,2022-06-21
+iPhone 6s,Flagship,Premium,2015-09-25,2019-08-01,8,2019,47,0.265,97.174,0.0257,0.9906,Discontinued,55,Decline,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2019-08-01,8,2019,35,1.327,91.068,0.1288,0.9034,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2019-08-01,8,2019,23,1.99,57.136,0.1931,0.7311,Discontinued,51,Growth,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2019-08-01,8,2019,41,0.25,31.268,0.0243,0.9441,Discontinued,53,Decline,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2019-08-01,8,2019,21,2.288,64.739,0.222,0.7289,Discontinued,49,Growth,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2019-08-01,8,2019,10,1.724,29.607,0.1673,0.273,Discontinued,61,Introduction,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2019-08-01,8,2019,11,2.46,30.517,0.2387,0.4373,Discontinued,46,Growth,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2019-09-01,9,2019,0,19.641,19.641,0.6345,0.1656,Discontinued,63,Introduction,False,1,2024-11-20
+iPhone 6s,Flagship,Premium,2015-09-25,2019-09-01,9,2019,48,0.199,97.373,0.0064,0.9926,Discontinued,55,Decline,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2019-09-01,9,2019,36,1.17,92.239,0.0378,0.915,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2019-09-01,9,2019,24,2.049,59.185,0.0662,0.7574,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2019-09-01,9,2019,42,0.232,31.5,0.0075,0.9511,Discontinued,53,Decline,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2019-09-01,9,2019,22,2.596,67.335,0.0839,0.7581,Discontinued,49,Growth,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2019-09-01,9,2019,11,2.369,31.976,0.0765,0.2949,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2019-09-01,9,2019,12,2.698,33.215,0.0872,0.4759,Discontinued,46,Growth,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2019-10-01,10,2019,1,1.616,21.257,0.1271,0.1792,Discontinued,63,Introduction,False,1,2024-11-20
+iPhone 6s,Flagship,Premium,2015-09-25,2019-10-01,10,2019,49,0.197,97.57,0.0155,0.9946,Discontinued,55,Decline,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2019-10-01,10,2019,37,1.182,93.42,0.093,0.9268,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2019-10-01,10,2019,25,1.844,61.028,0.145,0.781,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2019-10-01,10,2019,43,0.197,31.697,0.0155,0.957,Discontinued,53,Decline,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2019-10-01,10,2019,23,2.675,70.01,0.2104,0.7882,Discontinued,49,Growth,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2019-10-01,10,2019,12,2.539,34.515,0.1997,0.3183,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2019-10-01,10,2019,13,2.464,35.679,0.1938,0.5112,Discontinued,46,Growth,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2019-11-01,11,2019,2,1.824,23.081,0.1422,0.1946,Discontinued,63,Introduction,False,1,2024-11-20
+iPhone 6s,Flagship,Premium,2015-09-25,2019-11-01,11,2019,50,0.147,97.717,0.0115,0.9961,Discontinued,55,Decline,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2019-11-01,11,2019,38,1.048,94.468,0.0817,0.9372,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2019-11-01,11,2019,26,1.794,62.822,0.1399,0.8039,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2019-11-01,11,2019,44,0.185,31.882,0.0144,0.9626,Discontinued,53,Decline,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2019-11-01,11,2019,24,2.474,72.483,0.1929,0.816,Discontinued,49,Maturity,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2019-11-01,11,2019,13,2.894,37.409,0.2257,0.345,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2019-11-01,11,2019,14,2.459,38.138,0.1917,0.5465,Discontinued,46,Growth,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2019-12-01,12,2019,3,1.839,24.92,0.1453,0.2101,Discontinued,63,Introduction,False,1,2024-11-20
+iPhone 6s,Flagship,Premium,2015-09-25,2019-12-01,12,2019,51,0.136,97.853,0.0107,0.9975,Discontinued,55,Decline,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2019-12-01,12,2019,39,0.926,95.394,0.0732,0.9463,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2019-12-01,12,2019,27,1.771,64.594,0.1399,0.8266,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2019-12-01,12,2019,45,0.197,32.079,0.0156,0.9686,Discontinued,53,Decline,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2019-12-01,12,2019,25,2.311,74.795,0.1826,0.8421,Discontinued,49,Maturity,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2019-12-01,12,2019,14,3.001,40.41,0.2371,0.3727,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2019-12-01,12,2019,15,2.477,40.615,0.1957,0.5819,Discontinued,46,Growth,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2020-01-01,1,2020,4,1.677,26.597,0.1523,0.2242,Discontinued,63,Introduction,False,1,2024-11-20
+iPhone 6s,Flagship,Premium,2015-09-25,2020-01-01,1,2020,52,0.104,97.957,0.0094,0.9986,Discontinued,55,Decline,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2020-01-01,1,2020,40,0.725,96.119,0.0658,0.9535,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2020-01-01,1,2020,28,1.446,66.04,0.1313,0.8451,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2020-01-01,1,2020,46,0.189,32.267,0.0172,0.9743,Discontinued,53,Decline,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2020-01-01,1,2020,26,2.063,76.857,0.1874,0.8653,Discontinued,49,Maturity,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2020-01-01,1,2020,15,2.825,43.235,0.2566,0.3987,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2020-01-01,1,2020,16,1.982,42.597,0.18,0.6103,Discontinued,46,Growth,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2020-02-01,2,2020,5,1.524,28.121,0.151,0.2371,Discontinued,63,Introduction,False,1,2024-11-20
+iPhone 6s,Flagship,Premium,2015-09-25,2020-02-01,2,2020,53,0.078,98.035,0.0077,0.9994,Discontinued,55,Decline,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2020-02-01,2,2020,41,0.631,96.751,0.0625,0.9598,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2020-02-01,2,2020,29,1.316,67.356,0.1304,0.8619,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2020-02-01,2,2020,47,0.195,32.462,0.0193,0.9801,Discontinued,53,Decline,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2020-02-01,2,2020,27,1.62,78.477,0.1605,0.8835,Discontinued,49,Maturity,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2020-02-01,2,2020,16,2.791,46.026,0.2765,0.4245,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2020-02-01,2,2020,17,1.94,44.537,0.1922,0.6382,Discontinued,46,Growth,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2020-03-01,3,2020,6,1.557,29.678,0.1719,0.2502,Discontinued,63,Introduction,False,1,2024-11-20
+iPhone 6s,Flagship,Premium,2015-09-25,2020-03-01,3,2020,54,0.063,98.097,0.007,1.0,Discontinued,55,Decline,True,1,2020-03-25
+iPhone 7,Flagship,Premium,2016-09-16,2020-03-01,3,2020,42,0.536,97.287,0.0592,0.9651,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2020-03-01,3,2020,30,1.09,68.446,0.1203,0.8759,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2020-03-01,3,2020,48,0.167,32.63,0.0184,0.9852,Discontinued,53,Decline,False,1,2020-07-31
+iPhone X,Flagship,Ultra Premium,2017-11-03,2020-03-01,3,2020,28,1.406,79.883,0.1552,0.8993,Discontinued,49,Maturity,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2020-03-01,3,2020,17,2.517,48.544,0.2778,0.4477,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2020-03-01,3,2020,18,1.723,46.26,0.1902,0.6628,Discontinued,46,Growth,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2020-04-01,4,2020,7,1.502,31.181,0.0768,0.2628,Discontinued,63,Introduction,False,1,2024-11-20
+iPhone 7,Flagship,Premium,2016-09-16,2020-04-01,4,2020,43,0.434,97.721,0.0222,0.9694,Discontinued,57,Maturity,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2020-04-01,4,2020,31,0.928,69.374,0.0474,0.8878,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2020-04-01,4,2020,49,0.147,32.777,0.0075,0.9896,Discontinued,53,Decline,False,1,2020-07-31
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2020-04-01,4,2020,0,11.306,11.306,0.5779,0.2535,Discontinued,46,Introduction,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2020-04-01,4,2020,29,1.142,81.025,0.0584,0.9122,Discontinued,49,Maturity,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2020-04-01,4,2020,18,2.436,50.979,0.1245,0.4701,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2020-04-01,4,2020,19,1.668,47.928,0.0853,0.6867,Discontinued,46,Growth,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2020-05-01,5,2020,8,1.763,32.944,0.1977,0.2777,Discontinued,63,Introduction,False,1,2024-11-20
+iPhone 7,Flagship,Premium,2016-09-16,2020-05-01,5,2020,44,0.398,98.119,0.0446,0.9734,Discontinued,57,Decline,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2020-05-01,5,2020,32,0.955,70.329,0.1071,0.9,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2020-05-01,5,2020,50,0.133,32.91,0.0149,0.9937,Discontinued,53,Decline,False,1,2020-07-31
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2020-05-01,5,2020,1,0.957,12.263,0.1073,0.2749,Discontinued,46,Introduction,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2020-05-01,5,2020,30,0.978,82.003,0.1097,0.9232,Discontinued,49,Maturity,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2020-05-01,5,2020,19,2.204,53.184,0.2472,0.4905,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2020-05-01,5,2020,20,1.529,49.457,0.1715,0.7086,Discontinued,46,Growth,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2020-06-01,6,2020,9,1.627,34.571,0.1877,0.2914,Discontinued,63,Introduction,False,1,2024-11-20
+iPhone 7,Flagship,Premium,2016-09-16,2020-06-01,6,2020,45,0.37,98.489,0.0427,0.977,Discontinued,57,Decline,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2020-06-01,6,2020,33,0.864,71.194,0.0997,0.911,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2020-06-01,6,2020,51,0.116,33.026,0.0134,0.9972,Discontinued,53,Decline,False,1,2020-07-31
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2020-06-01,6,2020,2,0.942,13.204,0.1087,0.296,Discontinued,46,Introduction,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2020-06-01,6,2020,31,0.877,82.879,0.1012,0.9331,Discontinued,49,Maturity,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2020-06-01,6,2020,20,2.382,55.566,0.2747,0.5124,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2020-06-01,6,2020,21,1.492,50.949,0.1721,0.73,Discontinued,46,Growth,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2020-07-01,7,2020,10,2.092,36.663,0.2252,0.3091,Discontinued,63,Introduction,False,1,2024-11-20
+iPhone 7,Flagship,Premium,2016-09-16,2020-07-01,7,2020,46,0.355,98.844,0.0382,0.9806,Discontinued,57,Decline,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2020-07-01,7,2020,34,0.889,72.083,0.0957,0.9224,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (1st Gen),Budget,Value,2016-03-31,2020-07-01,7,2020,52,0.094,33.12,0.0101,1.0,Discontinued,53,Decline,False,1,2020-07-31
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2020-07-01,7,2020,3,1.019,14.224,0.1097,0.3189,Discontinued,46,Introduction,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2020-07-01,7,2020,32,0.689,83.569,0.0742,0.9408,Discontinued,49,Maturity,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2020-07-01,7,2020,21,2.65,58.216,0.2853,0.5369,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2020-07-01,7,2020,22,1.501,52.45,0.1616,0.7515,Discontinued,46,Maturity,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2020-08-01,8,2020,11,2.096,38.759,0.2213,0.3267,Discontinued,63,Introduction,False,1,2024-11-20
+iPhone 7,Flagship,Premium,2016-09-16,2020-08-01,8,2020,47,0.322,99.165,0.034,0.9838,Discontinued,57,Decline,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2020-08-01,8,2020,35,0.815,72.898,0.0861,0.9329,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2020-08-01,8,2020,4,0.836,15.06,0.0883,0.3377,Discontinued,46,Introduction,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2020-08-01,8,2020,33,0.7,84.268,0.0739,0.9487,Discontinued,49,Maturity,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2020-08-01,8,2020,22,3.034,61.25,0.3203,0.5649,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2020-08-01,8,2020,23,1.668,54.118,0.1761,0.7754,Discontinued,46,Maturity,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2020-09-01,9,2020,12,2.405,41.164,0.2449,0.347,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 7,Flagship,Premium,2016-09-16,2020-09-01,9,2020,48,0.322,99.487,0.0328,0.987,Discontinued,57,Decline,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2020-09-01,9,2020,36,0.805,73.703,0.082,0.9431,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2020-09-01,9,2020,5,0.771,15.831,0.0785,0.3549,Discontinued,46,Introduction,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2020-09-01,9,2020,34,0.751,85.019,0.0765,0.9572,Discontinued,49,Maturity,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2020-09-01,9,2020,23,3.021,64.271,0.3076,0.5927,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2020-09-01,9,2020,24,1.745,55.863,0.1777,0.8004,Discontinued,46,Maturity,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2020-10-01,10,2020,13,3.116,44.279,0.1082,0.3733,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2020-10-01,10,2020,0,18.346,18.346,0.6368,0.1468,Discontinued,59,Introduction,True,1,2025-08-23
+iPhone 7,Flagship,Premium,2016-09-16,2020-10-01,10,2020,49,0.279,99.766,0.0097,0.9897,Discontinued,57,Decline,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2020-10-01,10,2020,37,0.691,74.394,0.024,0.952,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2020-10-01,10,2020,6,0.713,16.544,0.0248,0.3709,Discontinued,46,Introduction,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2020-10-01,10,2020,35,0.61,85.629,0.0212,0.964,Discontinued,49,Maturity,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2020-10-01,10,2020,24,3.371,67.642,0.117,0.6238,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2020-10-01,10,2020,25,1.682,57.545,0.0584,0.8245,Discontinued,46,Maturity,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2020-11-01,11,2020,14,3.061,47.34,0.2461,0.3991,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2020-11-01,11,2020,1,2.209,20.554,0.1776,0.1645,Discontinued,59,Introduction,True,1,2025-08-23
+iPhone 7,Flagship,Premium,2016-09-16,2020-11-01,11,2020,50,0.275,100.041,0.0221,0.9924,Discontinued,57,Decline,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2020-11-01,11,2020,38,0.674,75.068,0.0542,0.9606,Discontinued,51,Maturity,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2020-11-01,11,2020,7,0.698,17.242,0.0561,0.3866,Discontinued,46,Introduction,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2020-11-01,11,2020,36,0.551,86.18,0.0443,0.9703,Discontinued,49,Maturity,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2020-11-01,11,2020,25,3.199,70.841,0.2572,0.6533,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2020-11-01,11,2020,26,1.773,59.318,0.1425,0.8499,Discontinued,46,Maturity,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2020-12-01,12,2020,15,2.658,49.998,0.2342,0.4215,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2020-12-01,12,2020,2,2.191,22.745,0.193,0.182,Discontinued,59,Introduction,True,1,2025-08-23
+iPhone 7,Flagship,Premium,2016-09-16,2020-12-01,12,2020,51,0.219,100.26,0.0193,0.9946,Discontinued,57,Decline,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2020-12-01,12,2020,39,0.483,75.551,0.0426,0.9668,Discontinued,51,Decline,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2020-12-01,12,2020,8,0.727,17.969,0.064,0.4029,Discontinued,46,Introduction,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2020-12-01,12,2020,37,0.518,86.698,0.0456,0.9761,Discontinued,49,Maturity,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2020-12-01,12,2020,26,3.091,73.932,0.2723,0.6818,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2020-12-01,12,2020,27,1.464,60.782,0.129,0.8709,Discontinued,46,Maturity,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2021-01-01,1,2021,16,2.358,52.356,0.2309,0.4414,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2021-01-01,1,2021,3,1.878,24.624,0.1839,0.197,Discontinued,59,Introduction,True,1,2025-08-23
+iPhone 7,Flagship,Premium,2016-09-16,2021-01-01,1,2021,52,0.162,100.422,0.0159,0.9962,Discontinued,57,Decline,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2021-01-01,1,2021,40,0.449,76.0,0.044,0.9725,Discontinued,51,Decline,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2021-01-01,1,2021,9,0.826,18.795,0.0809,0.4214,Discontinued,46,Growth,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2021-01-01,1,2021,38,0.452,87.151,0.0443,0.9812,Discontinued,49,Decline,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2021-01-01,1,2021,27,3.018,76.951,0.2956,0.7096,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2021-01-01,1,2021,28,1.068,61.851,0.1046,0.8862,Discontinued,46,Maturity,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2021-02-01,2,2021,17,1.942,54.298,0.215,0.4577,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2021-02-01,2,2021,4,2.157,26.781,0.2388,0.2143,Discontinued,59,Introduction,True,1,2025-08-23
+iPhone 7,Flagship,Premium,2016-09-16,2021-02-01,2,2021,53,0.118,100.54,0.0131,0.9974,Discontinued,57,Decline,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2021-02-01,2,2021,41,0.337,76.337,0.0373,0.9769,Discontinued,51,Decline,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2021-02-01,2,2021,10,0.986,19.781,0.1092,0.4435,Discontinued,46,Growth,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2021-02-01,2,2021,39,0.343,87.494,0.038,0.985,Discontinued,49,Decline,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2021-02-01,2,2021,28,2.174,79.124,0.2407,0.7297,Discontinued,61,Growth,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2021-02-01,2,2021,29,0.976,62.826,0.108,0.9002,Discontinued,46,Maturity,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2021-03-01,3,2021,18,2.226,56.524,0.2542,0.4765,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2021-03-01,3,2021,5,1.925,28.706,0.2198,0.2297,Discontinued,59,Introduction,True,1,2025-08-23
+iPhone 7,Flagship,Premium,2016-09-16,2021-03-01,3,2021,54,0.093,100.633,0.0106,0.9983,Discontinued,57,Decline,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2021-03-01,3,2021,42,0.301,76.638,0.0344,0.9807,Discontinued,51,Decline,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2021-03-01,3,2021,11,1.129,20.91,0.1289,0.4688,Discontinued,46,Growth,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2021-03-01,3,2021,40,0.293,87.787,0.0335,0.9883,Discontinued,49,Decline,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2021-03-01,3,2021,29,2.007,81.132,0.2292,0.7482,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2021-03-01,3,2021,30,0.782,63.608,0.0893,0.9114,Discontinued,46,Maturity,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2021-04-01,4,2021,19,2.664,59.188,0.2955,0.4989,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2021-04-01,4,2021,6,2.147,30.852,0.2382,0.2469,Discontinued,59,Introduction,True,1,2025-08-23
+iPhone 7,Flagship,Premium,2016-09-16,2021-04-01,4,2021,55,0.092,100.725,0.0102,0.9992,Discontinued,57,Decline,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2021-04-01,4,2021,43,0.25,76.888,0.0277,0.9839,Discontinued,51,Decline,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2021-04-01,4,2021,12,1.195,22.105,0.1326,0.4956,Discontinued,46,Growth,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2021-04-01,4,2021,41,0.219,88.006,0.0243,0.9908,Discontinued,49,Decline,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2021-04-01,4,2021,30,1.753,82.885,0.1945,0.7644,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2021-04-01,4,2021,31,0.695,64.303,0.0771,0.9214,Discontinued,46,Maturity,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2021-05-01,5,2021,20,2.437,61.625,0.2968,0.5195,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2021-05-01,5,2021,7,1.937,32.789,0.2359,0.2624,Discontinued,59,Introduction,True,1,2025-08-23
+iPhone 7,Flagship,Premium,2016-09-16,2021-05-01,5,2021,56,0.077,100.802,0.0094,1.0,Discontinued,57,Decline,True,1,2021-05-16
+iPhone 8,Mainstream,Mid,2017-09-22,2021-05-01,5,2021,44,0.242,77.129,0.0295,0.987,Discontinued,51,Decline,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2021-05-01,5,2021,13,1.167,23.272,0.1421,0.5218,Discontinued,46,Growth,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2021-05-01,5,2021,42,0.172,88.179,0.0209,0.9927,Discontinued,49,Decline,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2021-05-01,5,2021,31,1.512,84.397,0.1841,0.7783,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2021-05-01,5,2021,32,0.668,64.971,0.0813,0.9309,Discontinued,46,Maturity,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2021-06-01,6,2021,21,2.459,64.084,0.2876,0.5402,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2021-06-01,6,2021,8,2.105,34.894,0.2462,0.2792,Discontinued,59,Introduction,True,1,2025-08-23
+iPhone 8,Mainstream,Mid,2017-09-22,2021-06-01,6,2021,45,0.213,77.342,0.0249,0.9897,Discontinued,51,Decline,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2021-06-01,6,2021,14,1.297,24.569,0.1517,0.5508,Discontinued,46,Growth,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2021-06-01,6,2021,43,0.139,88.318,0.0163,0.9943,Discontinued,49,Decline,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2021-06-01,6,2021,32,1.677,86.073,0.1961,0.7938,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2021-06-01,6,2021,33,0.661,65.632,0.0773,0.9404,Discontinued,46,Maturity,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2021-07-01,7,2021,22,2.901,66.985,0.3052,0.5647,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2021-07-01,7,2021,9,2.597,37.491,0.2732,0.3,Discontinued,59,Introduction,True,1,2025-08-23
+iPhone 8,Mainstream,Mid,2017-09-22,2021-07-01,7,2021,46,0.173,77.515,0.0182,0.9919,Discontinued,51,Decline,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2021-07-01,7,2021,15,1.218,25.786,0.1281,0.5781,Discontinued,46,Growth,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2021-07-01,7,2021,44,0.136,88.453,0.0143,0.9958,Discontinued,49,Decline,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2021-07-01,7,2021,33,1.882,87.955,0.198,0.8111,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2021-07-01,7,2021,34,0.599,66.231,0.063,0.949,Discontinued,46,Maturity,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2021-08-01,8,2021,23,2.712,69.697,0.2844,0.5875,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2021-08-01,8,2021,10,3.043,40.534,0.3191,0.3243,Discontinued,59,Introduction,True,1,2025-08-23
+iPhone 8,Mainstream,Mid,2017-09-22,2021-08-01,8,2021,47,0.184,77.699,0.0193,0.9943,Discontinued,51,Decline,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2021-08-01,8,2021,16,1.052,26.838,0.1103,0.6017,Discontinued,46,Growth,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2021-08-01,8,2021,45,0.105,88.558,0.011,0.997,Discontinued,49,Decline,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2021-08-01,8,2021,34,1.807,89.762,0.1895,0.8278,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2021-08-01,8,2021,35,0.632,66.864,0.0663,0.9581,Discontinued,46,Decline,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2021-09-01,9,2021,24,3.128,72.826,0.1027,0.6139,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2021-09-01,9,2021,11,3.398,43.932,0.1115,0.3515,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2021-09-01,9,2021,0,20.369,20.369,0.6686,0.1518,Active,57,Introduction,True,0,2026-05-01
+iPhone 8,Mainstream,Mid,2017-09-22,2021-09-01,9,2021,48,0.157,77.856,0.0052,0.9963,Discontinued,51,Decline,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2021-09-01,9,2021,17,0.922,27.76,0.0303,0.6224,Discontinued,46,Growth,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2021-09-01,9,2021,46,0.085,88.643,0.0028,0.998,Discontinued,49,Decline,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2021-09-01,9,2021,35,1.904,91.666,0.0625,0.8454,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2021-09-01,9,2021,36,0.504,67.368,0.0165,0.9653,Discontinued,46,Decline,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2021-10-01,10,2021,25,3.234,76.06,0.2699,0.6412,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2021-10-01,10,2021,12,3.21,47.141,0.2679,0.3772,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2021-10-01,10,2021,1,1.884,22.253,0.1572,0.1658,Active,57,Introduction,True,0,2026-05-01
+iPhone 8,Mainstream,Mid,2017-09-22,2021-10-01,10,2021,49,0.146,78.002,0.0122,0.9982,Discontinued,51,Decline,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2021-10-01,10,2021,18,0.924,28.684,0.0771,0.6431,Discontinued,46,Growth,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2021-10-01,10,2021,47,0.101,88.744,0.0084,0.9991,Discontinued,49,Decline,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2021-10-01,10,2021,36,1.996,93.662,0.1666,0.8638,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2021-10-01,10,2021,37,0.489,67.857,0.0408,0.9723,Discontinued,46,Decline,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2021-11-01,11,2021,26,3.065,79.125,0.2424,0.667,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2021-11-01,11,2021,13,3.995,51.136,0.316,0.4092,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2021-11-01,11,2021,2,2.08,24.333,0.1645,0.1813,Active,57,Introduction,True,0,2026-05-01
+iPhone 8,Mainstream,Mid,2017-09-22,2021-11-01,11,2021,50,0.143,78.145,0.0113,1.0,Discontinued,51,Decline,False,1,2021-11-22
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2021-11-01,11,2021,19,0.865,29.549,0.0684,0.6625,Discontinued,46,Growth,False,1,2024-01-24
+iPhone X,Flagship,Ultra Premium,2017-11-03,2021-11-01,11,2021,48,0.079,88.823,0.0062,1.0,Discontinued,49,Decline,True,1,2021-11-03
+iPhone XR,Mainstream,Mid,2018-10-26,2021-11-01,11,2021,37,1.921,95.583,0.152,0.8815,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2021-11-01,11,2021,38,0.494,68.351,0.0391,0.9794,Discontinued,46,Decline,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2021-12-01,12,2021,27,2.993,82.118,0.2599,0.6922,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2021-12-01,12,2021,14,3.606,54.742,0.3132,0.438,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2021-12-01,12,2021,3,2.205,26.538,0.1915,0.1978,Active,57,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2021-12-01,12,2021,20,0.777,30.327,0.0675,0.6799,Discontinued,46,Growth,False,1,2024-01-24
+iPhone XR,Mainstream,Mid,2018-10-26,2021-12-01,12,2021,38,1.585,97.169,0.1376,0.8961,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2021-12-01,12,2021,39,0.349,68.7,0.0303,0.9844,Discontinued,46,Decline,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2022-01-01,1,2022,28,2.588,84.706,0.2341,0.7141,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2022-01-01,1,2022,15,3.819,58.561,0.3455,0.4686,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2022-01-01,1,2022,4,1.918,28.456,0.1735,0.2121,Active,57,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2022-01-01,1,2022,21,0.909,31.236,0.0822,0.7003,Discontinued,46,Growth,False,1,2024-01-24
+iPhone XR,Mainstream,Mid,2018-10-26,2022-01-01,1,2022,39,1.517,98.686,0.1372,0.9101,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2022-01-01,1,2022,40,0.302,69.002,0.0273,0.9887,Discontinued,46,Decline,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2022-02-01,2,2022,29,2.327,87.033,0.244,0.7337,Discontinued,63,Growth,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2022-02-01,2,2022,16,3.16,61.721,0.3313,0.4939,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2022-02-01,2,2022,5,1.66,30.116,0.174,0.2244,Active,57,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2022-02-01,2,2022,22,0.996,32.232,0.1044,0.7227,Discontinued,46,Maturity,False,1,2024-01-24
+iPhone XR,Mainstream,Mid,2018-10-26,2022-02-01,2,2022,40,1.177,99.863,0.1234,0.9209,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2022-02-01,2,2022,41,0.218,69.22,0.0229,0.9918,Discontinued,46,Decline,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2022-03-01,3,2022,30,1.889,88.922,0.1026,0.7496,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2022-03-01,3,2022,17,3.333,65.054,0.1811,0.5205,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2022-03-01,3,2022,6,1.84,31.956,0.1,0.2381,Active,57,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2022-03-01,3,2022,23,0.97,33.202,0.0527,0.7444,Discontinued,46,Maturity,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2022-03-01,3,2022,0,9.274,9.274,0.5038,0.2503,Discontinued,49,Introduction,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2022-03-01,3,2022,41,0.92,100.783,0.05,0.9294,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2022-03-01,3,2022,42,0.181,69.401,0.0098,0.9944,Discontinued,46,Decline,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2022-04-01,4,2022,31,1.964,90.886,0.2105,0.7662,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2022-04-01,4,2022,18,2.843,67.897,0.3047,0.5433,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2022-04-01,4,2022,7,1.769,33.725,0.1896,0.2513,Active,57,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2022-04-01,4,2022,24,1.075,34.277,0.1152,0.7685,Discontinued,46,Maturity,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2022-04-01,4,2022,1,0.74,10.015,0.0793,0.2703,Discontinued,49,Introduction,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2022-04-01,4,2022,42,0.795,101.578,0.0852,0.9368,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2022-04-01,4,2022,43,0.146,69.547,0.0156,0.9965,Discontinued,46,Decline,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2022-05-01,5,2022,32,2.024,92.91,0.2216,0.7832,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2022-05-01,5,2022,19,2.66,70.557,0.2912,0.5646,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2022-05-01,5,2022,8,2.001,35.726,0.219,0.2662,Active,57,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2022-05-01,5,2022,25,0.936,35.213,0.1025,0.7895,Discontinued,46,Maturity,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2022-05-01,5,2022,2,0.725,10.74,0.0794,0.2899,Discontinued,49,Introduction,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2022-05-01,5,2022,43,0.66,102.238,0.0722,0.9428,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2022-05-01,5,2022,44,0.129,69.676,0.0141,0.9984,Discontinued,46,Decline,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2022-06-01,6,2022,33,1.736,94.645,0.1799,0.7979,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2022-06-01,6,2022,20,3.131,73.688,0.3245,0.5896,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2022-06-01,6,2022,9,2.313,38.04,0.2397,0.2835,Active,57,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2022-06-01,6,2022,26,1.07,36.282,0.1109,0.8135,Discontinued,46,Maturity,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2022-06-01,6,2022,3,0.646,11.386,0.0669,0.3073,Discontinued,49,Introduction,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2022-06-01,6,2022,44,0.639,102.878,0.0662,0.9487,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone XS,Flagship,Premium,2018-09-21,2022-06-01,6,2022,45,0.115,69.791,0.0119,1.0,Discontinued,46,Decline,True,1,2022-06-21
+iPhone 11,Mainstream,Mid,2019-09-20,2022-07-01,7,2022,34,1.819,96.464,0.1897,0.8132,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2022-07-01,7,2022,21,3.219,76.907,0.3357,0.6154,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2022-07-01,7,2022,10,2.366,40.405,0.2467,0.3011,Active,57,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2022-07-01,7,2022,27,0.957,37.24,0.0998,0.8349,Discontinued,46,Maturity,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2022-07-01,7,2022,4,0.589,11.975,0.0614,0.3232,Discontinued,49,Introduction,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2022-07-01,7,2022,45,0.64,103.518,0.0667,0.9547,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2022-08-01,8,2022,35,2.183,98.648,0.2132,0.8316,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2022-08-01,8,2022,22,3.256,80.163,0.318,0.6414,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2022-08-01,8,2022,11,2.721,43.127,0.2657,0.3214,Active,57,Growth,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2022-08-01,8,2022,28,0.755,37.994,0.0737,0.8518,Discontinued,46,Maturity,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2022-08-01,8,2022,5,0.645,12.62,0.063,0.3407,Discontinued,49,Introduction,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2022-08-01,8,2022,46,0.68,104.198,0.0664,0.9609,Discontinued,61,Maturity,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2022-09-01,9,2022,36,1.966,100.614,0.0609,0.8482,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2022-09-01,9,2022,23,3.968,84.131,0.1229,0.6732,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2022-09-01,9,2022,12,3.514,46.64,0.1088,0.3476,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2022-09-01,9,2022,0,20.895,20.895,0.647,0.2044,Active,45,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2022-09-01,9,2022,29,0.679,38.673,0.021,0.8671,Discontinued,46,Maturity,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2022-09-01,9,2022,6,0.57,13.191,0.0177,0.3561,Discontinued,49,Introduction,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2022-09-01,9,2022,47,0.701,104.899,0.0217,0.9674,Discontinued,61,Decline,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2022-10-01,10,2022,37,2.097,102.711,0.1647,0.8658,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2022-10-01,10,2022,24,3.573,87.704,0.2806,0.7018,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2022-10-01,10,2022,13,3.479,50.119,0.2732,0.3735,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2022-10-01,10,2022,1,2.031,22.926,0.1595,0.2243,Active,45,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2022-10-01,10,2022,30,0.482,39.156,0.0379,0.8779,Discontinued,46,Maturity,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2022-10-01,10,2022,7,0.54,13.731,0.0424,0.3706,Discontinued,49,Introduction,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2022-10-01,10,2022,48,0.532,105.431,0.0418,0.9723,Discontinued,61,Decline,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2022-11-01,11,2022,38,1.696,104.407,0.1412,0.8801,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2022-11-01,11,2022,25,3.617,91.321,0.301,0.7307,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2022-11-01,11,2022,14,3.008,53.127,0.2504,0.3959,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2022-11-01,11,2022,2,2.049,24.975,0.1705,0.2443,Active,45,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2022-11-01,11,2022,31,0.487,39.643,0.0405,0.8888,Discontinued,46,Maturity,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2022-11-01,11,2022,8,0.609,14.34,0.0507,0.3871,Discontinued,49,Introduction,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2022-11-01,11,2022,49,0.549,105.98,0.0457,0.9774,Discontinued,61,Decline,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2022-12-01,12,2022,39,1.697,106.104,0.1355,0.8944,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2022-12-01,12,2022,26,3.433,94.754,0.2741,0.7582,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2022-12-01,12,2022,15,3.762,56.889,0.3004,0.4239,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2022-12-01,12,2022,3,1.97,26.945,0.1573,0.2636,Active,45,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2022-12-01,12,2022,32,0.502,40.145,0.0401,0.9001,Discontinued,46,Maturity,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2022-12-01,12,2022,9,0.729,15.069,0.0582,0.4067,Discontinued,49,Growth,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2022-12-01,12,2022,50,0.43,106.41,0.0343,0.9813,Discontinued,61,Decline,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2023-01-01,1,2023,40,1.327,107.431,0.1234,0.9056,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2023-01-01,1,2023,27,2.88,97.634,0.2679,0.7812,Discontinued,59,Growth,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2023-01-01,1,2023,16,3.424,60.313,0.3185,0.4495,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2023-01-01,1,2023,4,1.61,28.555,0.1498,0.2793,Active,45,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2023-01-01,1,2023,33,0.473,40.618,0.044,0.9107,Discontinued,46,Maturity,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2023-01-01,1,2023,10,0.637,15.706,0.0593,0.424,Discontinued,49,Growth,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2023-01-01,1,2023,51,0.4,106.81,0.0372,0.985,Discontinued,61,Decline,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2023-02-01,2,2023,41,1.132,108.563,0.1115,0.9152,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2023-02-01,2,2023,28,2.689,100.323,0.2649,0.8027,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2023-02-01,2,2023,17,2.967,63.279,0.2923,0.4716,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2023-02-01,2,2023,5,1.758,30.313,0.1732,0.2965,Active,45,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2023-02-01,2,2023,34,0.54,41.158,0.0532,0.9228,Discontinued,46,Maturity,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2023-02-01,2,2023,11,0.755,16.461,0.0744,0.4443,Discontinued,49,Growth,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2023-02-01,2,2023,52,0.311,107.121,0.0306,0.9879,Discontinued,61,Decline,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2023-03-01,3,2023,42,1.06,109.623,0.1158,0.9241,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2023-03-01,3,2023,29,2.138,102.46,0.2337,0.8198,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2023-03-01,3,2023,18,2.672,65.951,0.292,0.4915,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2023-03-01,3,2023,6,1.626,31.938,0.1777,0.3124,Active,45,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2023-03-01,3,2023,35,0.584,41.742,0.0638,0.9359,Discontinued,46,Decline,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2023-03-01,3,2023,12,0.85,17.311,0.0929,0.4673,Discontinued,49,Growth,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2023-03-01,3,2023,53,0.22,107.341,0.024,0.9899,Discontinued,61,Decline,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2023-04-01,4,2023,43,0.837,110.46,0.0927,0.9312,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2023-04-01,4,2023,30,1.866,104.326,0.2066,0.8348,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2023-04-01,4,2023,19,3.058,69.009,0.3385,0.5143,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2023-04-01,4,2023,7,1.56,33.498,0.1727,0.3277,Active,45,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2023-04-01,4,2023,36,0.454,42.197,0.0503,0.9461,Discontinued,46,Decline,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2023-04-01,4,2023,13,1.038,18.349,0.1149,0.4953,Discontinued,49,Growth,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2023-04-01,4,2023,54,0.22,107.561,0.0244,0.9919,Discontinued,61,Decline,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2023-05-01,5,2023,44,0.762,111.222,0.0817,0.9376,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2023-05-01,5,2023,31,1.898,106.225,0.2035,0.85,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2023-05-01,5,2023,20,3.06,72.069,0.3281,0.5371,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2023-05-01,5,2023,8,2.053,35.552,0.2201,0.3478,Active,45,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2023-05-01,5,2023,37,0.433,42.629,0.0464,0.9558,Discontinued,46,Decline,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2023-05-01,5,2023,14,0.951,19.3,0.102,0.521,Discontinued,49,Growth,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2023-05-01,5,2023,55,0.169,107.73,0.0181,0.9935,Discontinued,61,Decline,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2023-06-01,6,2023,45,0.78,112.002,0.079,0.9442,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2023-06-01,6,2023,32,1.529,107.754,0.1549,0.8622,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2023-06-01,6,2023,21,3.753,75.822,0.3801,0.565,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2023-06-01,6,2023,9,2.307,37.858,0.2337,0.3703,Active,45,Growth,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2023-06-01,6,2023,38,0.415,43.044,0.042,0.9651,Discontinued,46,Decline,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2023-06-01,6,2023,15,0.935,20.234,0.0947,0.5462,Discontinued,49,Growth,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2023-06-01,6,2023,56,0.154,107.884,0.0156,0.9949,Discontinued,61,Decline,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2023-07-01,7,2023,46,0.825,112.826,0.0855,0.9511,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2023-07-01,7,2023,33,1.361,109.115,0.1411,0.8731,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2023-07-01,7,2023,22,3.614,79.436,0.3747,0.592,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2023-07-01,7,2023,10,2.566,40.424,0.266,0.3954,Active,45,Growth,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2023-07-01,7,2023,39,0.387,43.432,0.0401,0.9738,Discontinued,46,Decline,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2023-07-01,7,2023,16,0.752,20.987,0.078,0.5665,Discontinued,49,Growth,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2023-07-01,7,2023,57,0.14,108.024,0.0145,0.9962,Discontinued,61,Decline,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2023-08-01,8,2023,47,0.699,113.525,0.0686,0.957,Discontinued,63,Maturity,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2023-08-01,8,2023,34,1.838,110.953,0.1804,0.8878,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2023-08-01,8,2023,23,3.88,83.316,0.3807,0.6209,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2023-08-01,8,2023,11,2.684,43.108,0.2634,0.4217,Active,45,Growth,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2023-08-01,8,2023,40,0.264,43.695,0.0259,0.9797,Discontinued,46,Decline,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2023-08-01,8,2023,17,0.687,21.674,0.0674,0.585,Discontinued,49,Growth,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2023-08-01,8,2023,58,0.139,108.163,0.0136,0.9975,Discontinued,61,Decline,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2023-09-01,9,2023,48,0.783,114.309,0.0229,0.9636,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2023-09-01,9,2023,35,1.94,112.893,0.0568,0.9033,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2023-09-01,9,2023,24,3.886,87.202,0.1137,0.6498,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2023-09-01,9,2023,12,3.148,46.257,0.0921,0.4525,Active,45,Growth,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2023-09-01,9,2023,0,23.326,23.326,0.6825,0.1977,Active,33,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2023-09-01,9,2023,41,0.24,43.936,0.007,0.9851,Discontinued,46,Decline,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2023-09-01,9,2023,18,0.711,22.385,0.0208,0.6042,Discontinued,49,Growth,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2023-09-01,9,2023,59,0.144,108.307,0.0042,0.9988,Discontinued,61,Decline,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2023-10-01,10,2023,49,0.662,114.971,0.0523,0.9692,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2023-10-01,10,2023,36,1.546,114.439,0.122,0.9157,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2023-10-01,10,2023,25,4.142,91.344,0.327,0.6807,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2023-10-01,10,2023,13,3.01,49.267,0.2376,0.482,Active,45,Growth,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2023-10-01,10,2023,1,2.288,25.613,0.1806,0.2171,Active,33,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2023-10-01,10,2023,42,0.222,44.158,0.0175,0.99,Discontinued,46,Decline,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2023-10-01,10,2023,19,0.669,23.054,0.0528,0.6223,Discontinued,49,Growth,False,1,2026-03-18
+iPhone XR,Mainstream,Mid,2018-10-26,2023-10-01,10,2023,60,0.128,108.435,0.0101,1.0,Discontinued,61,Decline,False,1,2023-10-26
+iPhone 11,Mainstream,Mid,2019-09-20,2023-11-01,11,2023,50,0.653,115.624,0.0534,0.9747,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2023-11-01,11,2023,37,1.277,115.716,0.1044,0.9259,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2023-11-01,11,2023,26,3.887,95.231,0.3178,0.7097,Active,57,Growth,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2023-11-01,11,2023,14,3.046,52.313,0.2491,0.5117,Active,45,Growth,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2023-11-01,11,2023,2,2.51,28.123,0.2052,0.2383,Active,33,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2023-11-01,11,2023,43,0.152,44.31,0.0124,0.9934,Discontinued,46,Decline,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2023-11-01,11,2023,20,0.705,23.76,0.0576,0.6413,Discontinued,49,Growth,False,1,2026-03-18
+iPhone 11,Mainstream,Mid,2019-09-20,2023-12-01,12,2023,51,0.425,116.05,0.037,0.9783,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2023-12-01,12,2023,38,1.284,117.0,0.1118,0.9362,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2023-12-01,12,2023,27,3.687,98.918,0.3211,0.7372,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2023-12-01,12,2023,15,2.653,54.965,0.2311,0.5377,Active,45,Growth,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2023-12-01,12,2023,3,2.576,30.699,0.2244,0.2602,Active,33,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2023-12-01,12,2023,44,0.144,44.454,0.0125,0.9967,Discontinued,46,Decline,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2023-12-01,12,2023,21,0.713,24.473,0.0621,0.6606,Discontinued,49,Growth,False,1,2026-03-18
+iPhone 11,Mainstream,Mid,2019-09-20,2024-01-01,1,2024,52,0.397,116.446,0.038,0.9816,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2024-01-01,1,2024,39,1.097,118.098,0.1049,0.945,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2024-01-01,1,2024,28,2.877,101.796,0.2751,0.7586,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2024-01-01,1,2024,16,2.733,57.698,0.2613,0.5644,Active,45,Growth,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2024-01-01,1,2024,4,2.41,33.109,0.2304,0.2806,Active,33,Introduction,True,0,2026-05-01
+iPhone SE (2nd Gen),Budget,Value,2020-04-24,2024-01-01,1,2024,45,0.148,44.602,0.0142,1.0,Discontinued,46,Decline,False,1,2024-01-24
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2024-01-01,1,2024,22,0.796,25.269,0.0761,0.6821,Discontinued,49,Growth,False,1,2026-03-18
+iPhone 11,Mainstream,Mid,2019-09-20,2024-02-01,2,2024,53,0.301,116.747,0.0325,0.9842,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2024-02-01,2,2024,40,0.915,119.013,0.0989,0.9523,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2024-02-01,2,2024,29,2.517,104.313,0.272,0.7774,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2024-02-01,2,2024,17,2.438,60.136,0.2634,0.5883,Active,45,Growth,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2024-02-01,2,2024,5,2.241,35.351,0.2421,0.2996,Active,33,Introduction,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2024-02-01,2,2024,23,0.843,26.112,0.0911,0.7048,Discontinued,49,Growth,False,1,2026-03-18
+iPhone 11,Mainstream,Mid,2019-09-20,2024-03-01,3,2024,54,0.266,117.013,0.0315,0.9864,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2024-03-01,3,2024,41,0.701,119.714,0.083,0.9579,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2024-03-01,3,2024,30,2.213,106.526,0.262,0.7938,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2024-03-01,3,2024,18,2.043,62.179,0.2418,0.6083,Active,45,Growth,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2024-03-01,3,2024,6,2.315,37.665,0.274,0.3192,Active,33,Introduction,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2024-03-01,3,2024,24,0.91,27.022,0.1077,0.7294,Discontinued,49,Maturity,False,1,2026-03-18
+iPhone 11,Mainstream,Mid,2019-09-20,2024-04-01,4,2024,55,0.249,117.262,0.0296,0.9885,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2024-04-01,4,2024,42,0.658,120.372,0.0781,0.9632,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2024-04-01,4,2024,31,2.221,108.747,0.2636,0.8104,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2024-04-01,4,2024,19,2.159,64.337,0.2562,0.6294,Active,45,Growth,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2024-04-01,4,2024,7,2.234,39.899,0.2651,0.3381,Active,33,Introduction,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2024-04-01,4,2024,25,0.905,27.927,0.1074,0.7538,Discontinued,49,Maturity,False,1,2026-03-18
+iPhone 11,Mainstream,Mid,2019-09-20,2024-05-01,5,2024,56,0.222,117.484,0.0266,0.9904,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2024-05-01,5,2024,43,0.562,120.934,0.0675,0.9677,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2024-05-01,5,2024,32,2.256,111.002,0.2708,0.8272,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2024-05-01,5,2024,20,2.188,66.525,0.2626,0.6508,Active,45,Growth,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2024-05-01,5,2024,8,2.383,42.282,0.286,0.3583,Active,33,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2024-05-01,5,2024,26,0.721,28.648,0.0865,0.7733,Discontinued,49,Maturity,False,1,2026-03-18
+iPhone 11,Mainstream,Mid,2019-09-20,2024-06-01,6,2024,57,0.211,117.695,0.0241,0.9922,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2024-06-01,6,2024,44,0.44,121.373,0.0503,0.9712,Discontinued,59,Maturity,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2024-06-01,6,2024,33,1.999,113.001,0.2283,0.8421,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2024-06-01,6,2024,21,2.62,69.145,0.2992,0.6764,Active,45,Growth,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2024-06-01,6,2024,9,2.862,45.144,0.3269,0.3826,Active,33,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2024-06-01,6,2024,27,0.624,29.272,0.0713,0.7901,Discontinued,49,Maturity,False,1,2026-03-18
+iPhone 11,Mainstream,Mid,2019-09-20,2024-07-01,7,2024,58,0.208,117.903,0.0226,0.9939,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2024-07-01,7,2024,45,0.488,121.861,0.053,0.9751,Discontinued,59,Decline,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2024-07-01,7,2024,34,2.058,115.059,0.2234,0.8574,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2024-07-01,7,2024,22,2.651,71.796,0.2878,0.7023,Active,45,Growth,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2024-07-01,7,2024,10,3.106,48.25,0.3372,0.4089,Active,33,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2024-07-01,7,2024,28,0.7,29.971,0.076,0.809,Discontinued,49,Maturity,False,1,2026-03-18
+iPhone 11,Mainstream,Mid,2019-09-20,2024-08-01,8,2024,59,0.206,118.109,0.0209,0.9957,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2024-08-01,8,2024,46,0.513,122.375,0.0521,0.9792,Discontinued,59,Decline,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2024-08-01,8,2024,35,2.2,117.259,0.2236,0.8738,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2024-08-01,8,2024,23,2.64,74.437,0.2683,0.7282,Active,45,Maturity,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2024-08-01,8,2024,11,3.662,51.912,0.3722,0.4399,Active,33,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2024-08-01,8,2024,29,0.618,30.59,0.0628,0.8257,Discontinued,49,Maturity,False,1,2026-03-18
+iPhone 11,Mainstream,Mid,2019-09-20,2024-09-01,9,2024,60,0.178,118.287,0.0051,0.9971,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2024-09-01,9,2024,47,0.434,122.809,0.0124,0.9827,Discontinued,59,Decline,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2024-09-01,9,2024,36,2.083,119.342,0.0596,0.8894,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2024-09-01,9,2024,24,2.747,77.184,0.0786,0.755,Active,45,Maturity,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2024-09-01,9,2024,12,4.003,55.915,0.1145,0.4739,Active,33,Growth,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2024-09-01,9,2024,0,25.052,25.052,0.7164,0.1898,Active,21,Introduction,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2024-09-01,9,2024,30,0.47,31.06,0.0134,0.8384,Discontinued,49,Maturity,False,1,2026-03-18
+iPhone 11,Mainstream,Mid,2019-09-20,2024-10-01,10,2024,61,0.181,118.468,0.014,0.9987,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2024-10-01,10,2024,48,0.389,123.198,0.0301,0.9858,Discontinued,59,Decline,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2024-10-01,10,2024,37,2.135,121.477,0.1652,0.9053,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2024-10-01,10,2024,25,2.654,79.838,0.2054,0.781,Active,45,Maturity,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2024-10-01,10,2024,13,3.774,59.689,0.2921,0.5058,Active,33,Growth,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2024-10-01,10,2024,1,3.38,28.432,0.2616,0.2154,Active,21,Introduction,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2024-10-01,10,2024,31,0.408,31.468,0.0316,0.8494,Discontinued,49,Maturity,False,1,2026-03-18
+iPhone 11,Mainstream,Mid,2019-09-20,2024-11-01,11,2024,62,0.157,118.625,0.0131,1.0,Discontinued,63,Decline,False,1,2024-11-20
+iPhone 12,Flagship,Premium,2020-10-23,2024-11-01,11,2024,49,0.352,123.55,0.0294,0.9886,Discontinued,59,Decline,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2024-11-01,11,2024,38,1.524,123.0,0.1273,0.9166,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2024-11-01,11,2024,26,2.44,82.278,0.2039,0.8049,Active,45,Maturity,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2024-11-01,11,2024,14,3.948,63.636,0.3299,0.5393,Active,33,Growth,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2024-11-01,11,2024,2,3.086,31.518,0.2578,0.2388,Active,21,Introduction,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2024-11-01,11,2024,32,0.462,31.93,0.0386,0.8619,Discontinued,49,Maturity,False,1,2026-03-18
+iPhone 12,Flagship,Premium,2020-10-23,2024-12-01,12,2024,50,0.317,123.867,0.0263,0.9911,Discontinued,59,Decline,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2024-12-01,12,2024,39,1.478,124.479,0.1224,0.9276,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2024-12-01,12,2024,27,2.051,84.329,0.1699,0.8249,Active,45,Maturity,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2024-12-01,12,2024,15,4.285,67.921,0.355,0.5756,Active,33,Growth,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2024-12-01,12,2024,3,3.441,34.959,0.285,0.2648,Active,21,Introduction,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2024-12-01,12,2024,33,0.5,32.431,0.0414,0.8754,Discontinued,49,Maturity,False,1,2026-03-18
+iPhone 12,Flagship,Premium,2020-10-23,2025-01-01,1,2025,51,0.22,124.087,0.0216,0.9929,Discontinued,59,Decline,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2025-01-01,1,2025,40,1.249,125.728,0.1228,0.9369,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2025-01-01,1,2025,28,1.906,86.235,0.1874,0.8436,Active,45,Maturity,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2025-01-01,1,2025,16,3.294,71.216,0.3239,0.6035,Active,33,Growth,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2025-01-01,1,2025,4,2.952,37.911,0.2903,0.2872,Active,21,Introduction,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2025-01-01,1,2025,34,0.549,32.98,0.054,0.8902,Discontinued,49,Maturity,False,1,2026-03-18
+iPhone 12,Flagship,Premium,2020-10-23,2025-02-01,2,2025,52,0.203,124.29,0.0229,0.9945,Discontinued,59,Decline,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2025-02-01,2,2025,41,0.911,126.639,0.1029,0.9437,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2025-02-01,2,2025,29,1.565,87.8,0.1768,0.8589,Active,45,Maturity,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2025-02-01,2,2025,17,2.773,73.989,0.3133,0.627,Active,33,Growth,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2025-02-01,2,2025,5,2.883,40.794,0.3257,0.309,Active,21,Introduction,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2025-02-01,2,2025,35,0.516,33.496,0.0583,0.9041,Discontinued,49,Maturity,False,1,2026-03-18
+iPhone 12,Flagship,Premium,2020-10-23,2025-03-01,3,2025,53,0.154,124.444,0.0187,0.9957,Discontinued,59,Decline,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2025-03-01,3,2025,42,0.844,127.483,0.1023,0.95,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2025-03-01,3,2025,30,1.311,89.111,0.1589,0.8717,Active,45,Maturity,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2025-03-01,3,2025,18,2.602,76.59,0.3153,0.6491,Active,33,Growth,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2025-03-01,3,2025,6,2.866,43.66,0.3473,0.3308,Active,21,Introduction,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2025-03-01,3,2025,36,0.475,33.971,0.0576,0.917,Discontinued,49,Maturity,False,1,2026-03-18
+iPhone 12,Flagship,Premium,2020-10-23,2025-04-01,4,2025,54,0.145,124.589,0.0161,0.9969,Discontinued,59,Decline,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2025-04-01,4,2025,43,0.737,128.22,0.0817,0.9555,Active,57,Maturity,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2025-04-01,4,2025,31,1.351,90.463,0.1497,0.885,Active,45,Maturity,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2025-04-01,4,2025,19,2.866,79.456,0.3177,0.6734,Active,33,Growth,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2025-04-01,4,2025,7,3.492,47.152,0.3871,0.3572,Active,21,Introduction,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2025-04-01,4,2025,37,0.431,34.402,0.0478,0.9286,Discontinued,49,Maturity,False,1,2026-03-18
+iPhone 12,Flagship,Premium,2020-10-23,2025-05-01,5,2025,55,0.107,124.696,0.0123,0.9978,Discontinued,59,Decline,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2025-05-01,5,2025,44,0.714,128.933,0.0823,0.9608,Active,57,Decline,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2025-05-01,5,2025,32,1.285,91.748,0.1482,0.8975,Active,45,Maturity,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2025-05-01,5,2025,20,2.884,82.34,0.3326,0.6978,Active,33,Growth,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2025-05-01,5,2025,8,3.268,50.42,0.3768,0.382,Active,21,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2025-05-01,5,2025,38,0.414,34.817,0.0477,0.9398,Discontinued,49,Decline,False,1,2026-03-18
+iPhone 12,Flagship,Premium,2020-10-23,2025-06-01,6,2025,56,0.108,124.804,0.0126,0.9986,Discontinued,59,Decline,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2025-06-01,6,2025,45,0.75,129.683,0.0873,0.9664,Active,57,Decline,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2025-06-01,6,2025,33,1.095,92.843,0.1274,0.9082,Active,45,Maturity,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2025-06-01,6,2025,21,2.988,85.328,0.3478,0.7231,Active,33,Maturity,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2025-06-01,6,2025,9,3.3,53.719,0.3841,0.407,Active,21,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2025-06-01,6,2025,39,0.351,35.168,0.0409,0.9493,Discontinued,49,Decline,False,1,2026-03-18
+iPhone 12,Flagship,Premium,2020-10-23,2025-07-01,7,2025,57,0.083,124.887,0.0083,0.9993,Discontinued,59,Decline,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2025-07-01,7,2025,46,0.669,130.352,0.067,0.9714,Active,57,Decline,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2025-07-01,7,2025,34,1.261,94.104,0.1262,0.9206,Active,45,Maturity,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2025-07-01,7,2025,22,3.465,88.793,0.3468,0.7525,Active,33,Maturity,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2025-07-01,7,2025,10,4.233,57.952,0.4237,0.439,Active,21,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2025-07-01,7,2025,40,0.28,35.447,0.028,0.9568,Discontinued,49,Decline,False,1,2026-03-18
+iPhone 12,Flagship,Premium,2020-10-23,2025-08-01,8,2025,58,0.09,124.977,0.0096,1.0,Discontinued,59,Decline,True,1,2025-08-23
+iPhone 13,Flagship,Premium,2021-09-24,2025-08-01,8,2025,47,0.611,130.963,0.0649,0.976,Active,57,Decline,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2025-08-01,8,2025,35,1.358,95.462,0.1443,0.9339,Active,45,Maturity,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2025-08-01,8,2025,23,2.713,91.506,0.2884,0.7755,Active,33,Maturity,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2025-08-01,8,2025,11,4.35,62.302,0.4624,0.472,Active,21,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2025-08-01,8,2025,41,0.286,35.734,0.0304,0.9645,Discontinued,49,Decline,False,1,2026-03-18
+iPhone 13,Flagship,Premium,2021-09-24,2025-09-01,9,2025,48,0.617,131.58,0.0598,0.9806,Active,57,Decline,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2025-09-01,9,2025,36,1.306,96.768,0.1266,0.9466,Active,45,Maturity,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2025-09-01,9,2025,24,3.466,94.972,0.3359,0.8048,Active,33,Maturity,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2025-09-01,9,2025,12,4.692,66.994,0.4547,0.5075,Active,21,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2025-09-01,9,2025,42,0.238,35.972,0.0231,0.971,Discontinued,49,Decline,False,1,2026-03-18
+iPhone 13,Flagship,Premium,2021-09-24,2025-10-01,10,2025,49,0.601,132.182,0.0546,0.985,Active,57,Decline,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2025-10-01,10,2025,37,1.198,97.966,0.1089,0.9584,Active,45,Decline,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2025-10-01,10,2025,25,3.619,98.591,0.329,0.8355,Active,33,Maturity,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2025-10-01,10,2025,13,5.379,72.373,0.489,0.5483,Active,21,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2025-10-01,10,2025,43,0.202,36.174,0.0184,0.9764,Discontinued,49,Decline,False,1,2026-03-18
+iPhone 13,Flagship,Premium,2021-09-24,2025-11-01,11,2025,50,0.452,132.634,0.0481,0.9884,Active,57,Decline,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2025-11-01,11,2025,38,0.987,98.953,0.105,0.968,Active,45,Decline,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2025-11-01,11,2025,26,2.773,101.364,0.2949,0.859,Active,33,Maturity,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2025-11-01,11,2025,14,5.026,77.399,0.5346,0.5864,Active,21,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2025-11-01,11,2025,44,0.164,36.338,0.0174,0.9809,Discontinued,49,Decline,False,1,2026-03-18
+iPhone 13,Flagship,Premium,2021-09-24,2025-12-01,12,2025,51,0.378,133.012,0.0431,0.9912,Active,57,Decline,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2025-12-01,12,2025,39,0.783,99.736,0.0892,0.9757,Active,45,Decline,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2025-12-01,12,2025,27,2.59,103.954,0.2951,0.881,Active,33,Maturity,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2025-12-01,12,2025,15,4.844,82.243,0.5519,0.6231,Active,21,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2025-12-01,12,2025,45,0.182,36.52,0.0207,0.9858,Discontinued,49,Decline,False,1,2026-03-18
+iPhone 13,Flagship,Premium,2021-09-24,2026-01-01,1,2026,52,0.34,133.352,0.0444,0.9938,Active,57,Decline,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2026-01-01,1,2026,40,0.631,100.366,0.0824,0.9818,Active,45,Decline,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2026-01-01,1,2026,28,2.157,106.111,0.2818,0.8992,Active,33,Maturity,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2026-01-01,1,2026,16,4.349,86.592,0.5681,0.656,Active,21,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2026-01-01,1,2026,46,0.178,36.699,0.0233,0.9906,Discontinued,49,Decline,False,1,2026-03-18
+iPhone 13,Flagship,Premium,2021-09-24,2026-02-01,2,2026,53,0.258,133.61,0.0379,0.9957,Active,57,Decline,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2026-02-01,2,2026,41,0.567,100.934,0.0833,0.9874,Active,45,Decline,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2026-02-01,2,2026,29,1.804,107.915,0.2651,0.9145,Active,33,Maturity,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2026-02-01,2,2026,17,4.003,90.595,0.5882,0.6863,Active,21,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2026-02-01,2,2026,47,0.173,36.872,0.0254,0.9953,Discontinued,49,Decline,False,1,2026-03-18
+iPhone 13,Flagship,Premium,2021-09-24,2026-03-01,3,2026,54,0.224,133.834,0.0364,0.9973,Active,57,Decline,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2026-03-01,3,2026,42,0.47,101.404,0.0765,0.992,Active,45,Decline,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2026-03-01,3,2026,30,1.612,109.527,0.2622,0.9282,Active,33,Maturity,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2026-03-01,3,2026,18,3.666,94.261,0.5964,0.7141,Active,21,Growth,True,0,2026-05-01
+iPhone SE (3rd Gen),Budget,Value,2022-03-18,2026-03-01,3,2026,48,0.175,37.047,0.0285,1.0,Discontinued,49,Decline,False,1,2026-03-18
+iPhone 13,Flagship,Premium,2021-09-24,2026-04-01,4,2026,55,0.183,134.017,0.0355,0.9987,Active,57,Decline,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2026-04-01,4,2026,43,0.431,101.834,0.0837,0.9962,Active,45,Decline,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2026-04-01,4,2026,31,1.624,111.151,0.3155,0.942,Active,33,Maturity,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2026-04-01,4,2026,19,2.91,97.171,0.5653,0.7361,Active,21,Growth,True,0,2026-05-01
+iPhone 13,Flagship,Premium,2021-09-24,2026-05-01,5,2026,56,0.173,134.19,0.0307,1.0,Active,57,Decline,True,0,2026-05-01
+iPhone 14,Flagship,Premium,2022-09-16,2026-05-01,5,2026,44,0.389,102.223,0.0691,1.0,Active,45,Decline,True,0,2026-05-01
+iPhone 15,Flagship,Premium,2023-09-22,2026-05-01,5,2026,32,1.565,112.715,0.2779,0.9552,Active,33,Maturity,True,0,2026-05-01
+iPhone 16,Flagship,Premium,2024-09-20,2026-05-01,5,2026,20,3.505,100.676,0.6223,0.7627,Active,21,Maturity,True,0,2026-05-01
